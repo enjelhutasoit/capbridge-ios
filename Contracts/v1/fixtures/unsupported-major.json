@@ -1,0 +1,15 @@
+{
+  "request": {
+    "protocolVersion": "2.0.0",
+    "callbackId": "major-2",
+    "method": "future.method",
+    "params": {}
+  },
+  "reply": {
+    "protocolVersion": "1.0.0",
+    "callbackId": "major-2",
+    "error": {
+      "code": "UNSUPPORTED_VERSION"
+    }
+  }
+}

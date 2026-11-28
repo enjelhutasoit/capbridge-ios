@@ -1,0 +1,19 @@
+{
+  "request": {
+    "protocolVersion": "1.0.0",
+    "callbackId": "disabled-1",
+    "method": "paymentIntent.prepare",
+    "params": {
+      "amountMinor": 1250,
+      "currency": "USD",
+      "idempotencyKey": "order-17"
+    }
+  },
+  "reply": {
+    "protocolVersion": "1.0.0",
+    "callbackId": "disabled-1",
+    "error": {
+      "code": "METHOD_DISABLED"
+    }
+  }
+}

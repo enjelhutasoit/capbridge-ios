@@ -1,0 +1,15 @@
+{
+  "request": {
+    "protocolVersion": "1.0.0",
+    "callbackId": "null-params",
+    "method": "profile.read",
+    "params": null
+  },
+  "reply": {
+    "protocolVersion": "1.0.0",
+    "callbackId": "null-params",
+    "error": {
+      "code": "INVALID_REQUEST"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "request": {
+    "protocolVersion": "1.0.0",
+    "callbackId": "deadline-1",
+    "method": "profile.read",
+    "params": {}
+  },
+  "reply": {
+    "protocolVersion": "1.0.0",
+    "callbackId": "deadline-1",
+    "error": {
+      "code": "TIMEOUT"
+    }
+  }
+}

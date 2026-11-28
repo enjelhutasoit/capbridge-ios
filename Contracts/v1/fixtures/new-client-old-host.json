@@ -1,0 +1,18 @@
+{
+  "request": {
+    "protocolVersion": "1.1.0",
+    "callbackId": "minor-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "method": "profile.read",
+    "params": {
+      "presentationHint": "compact"
+    },
+    "traceHint": true
+  },
+  "reply": {
+    "protocolVersion": "1.0.0",
+    "callbackId": "minor-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "result": {
+      "displayName": "Demo Member"
+    }
+  }
+}

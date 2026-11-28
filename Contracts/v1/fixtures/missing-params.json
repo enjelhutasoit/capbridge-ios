@@ -1,0 +1,14 @@
+{
+  "request": {
+    "protocolVersion": "1.0.0",
+    "callbackId": "missing-params",
+    "method": "profile.read"
+  },
+  "reply": {
+    "protocolVersion": "1.0.0",
+    "callbackId": "missing-params",
+    "error": {
+      "code": "INVALID_REQUEST"
+    }
+  }
+}

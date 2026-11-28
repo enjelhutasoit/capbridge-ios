@@ -1,0 +1,19 @@
+{
+  "request": {
+    "protocolVersion": "1.0.0",
+    "callbackId": "fractional-amount",
+    "method": "paymentIntent.prepare",
+    "params": {
+      "amountMinor": 12.5,
+      "currency": "USD",
+      "idempotencyKey": "order-17"
+    }
+  },
+  "reply": {
+    "protocolVersion": "1.0.0",
+    "callbackId": "fractional-amount",
+    "error": {
+      "code": "INVALID_REQUEST"
+    }
+  }
+}

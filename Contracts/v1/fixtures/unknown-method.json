@@ -1,0 +1,15 @@
+{
+  "request": {
+    "protocolVersion": "1.0.0",
+    "callbackId": "unknown-method",
+    "method": "future.method",
+    "params": {}
+  },
+  "reply": {
+    "protocolVersion": "1.0.0",
+    "callbackId": "unknown-method",
+    "error": {
+      "code": "UNKNOWN_METHOD"
+    }
+  }
+}

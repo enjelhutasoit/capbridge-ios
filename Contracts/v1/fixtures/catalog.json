@@ -1,0 +1,19 @@
+{
+  "request": {
+    "protocolVersion": "1.0.0",
+    "callbackId": "catalog-1",
+    "method": "platform.capabilities",
+    "params": {}
+  },
+  "reply": {
+    "protocolVersion": "1.0.0",
+    "callbackId": "catalog-1",
+    "result": {
+      "methods": [
+        "paymentIntent.prepare",
+        "platform.capabilities",
+        "profile.read"
+      ]
+    }
+  }
+}
