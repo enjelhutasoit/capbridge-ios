@@ -1,0 +1,9 @@
+{
+  "request": {
+    "protocolVersion": "1.0.0",
+    "callbackId": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "method": "profile.read",
+    "params": {}
+  },
+  "reply": null
+}

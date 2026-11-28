@@ -1,0 +1,15 @@
+{
+  "request": {
+    "protocolVersion": "1.0.0",
+    "callbackId": "profile-1",
+    "method": "profile.read",
+    "params": {}
+  },
+  "reply": {
+    "protocolVersion": "1.0.0",
+    "callbackId": "profile-1",
+    "result": {
+      "displayName": "Demo Member"
+    }
+  }
+}

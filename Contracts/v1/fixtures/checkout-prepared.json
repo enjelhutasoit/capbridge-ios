@@ -1,0 +1,20 @@
+{
+  "request": {
+    "protocolVersion": "1.0.0",
+    "callbackId": "checkout-pay-1",
+    "method": "paymentIntent.prepare",
+    "params": {
+      "amountMinor": 1250,
+      "currency": "USD",
+      "idempotencyKey": "order-17"
+    }
+  },
+  "reply": {
+    "protocolVersion": "1.0.0",
+    "callbackId": "checkout-pay-1",
+    "result": {
+      "intentId": "intent-demo-17",
+      "status": "prepared"
+    }
+  }
+}

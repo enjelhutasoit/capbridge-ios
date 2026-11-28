@@ -1,0 +1,17 @@
+{
+  "request": {
+    "protocolVersion": "1.0.0",
+    "callbackId": "old-client",
+    "method": "profile.read",
+    "params": {}
+  },
+  "reply": {
+    "protocolVersion": "1.1.0",
+    "callbackId": "old-client",
+    "result": {
+      "displayName": "Demo Member",
+      "badge": "demo"
+    },
+    "revisionHint": 1
+  }
+}

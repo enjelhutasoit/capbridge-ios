@@ -1,0 +1,15 @@
+{
+  "request": {
+    "protocolVersion": "1.0.0",
+    "callbackId": "future-error",
+    "method": "profile.read",
+    "params": {}
+  },
+  "reply": {
+    "protocolVersion": "1.1.0",
+    "callbackId": "future-error",
+    "error": {
+      "code": "FUTURE_FAILURE"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "request": {
+    "protocolVersion": "1.0.0",
+    "callbackId": "future-status",
+    "method": "paymentIntent.prepare",
+    "params": {
+      "amountMinor": 1250,
+      "currency": "USD",
+      "idempotencyKey": "order-17"
+    }
+  },
+  "reply": {
+    "protocolVersion": "1.1.0",
+    "callbackId": "future-status",
+    "result": {
+      "intentId": "intent-demo-17",
+      "status": "queued"
+    }
+  }
+}
