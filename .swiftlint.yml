@@ -1,0 +1,30 @@
+only_rules:
+  - force_unwrapping
+  - force_cast
+  - force_try
+  - custom_rules
+
+force_unwrapping:
+  severity: error
+force_cast: error
+force_try:
+  severity: error
+
+excluded:
+  - Tooling/LintFixtures
+  - .build
+  - "**/.build"
+  - "**/DerivedData"
+
+check_for_updates: false
+
+custom_rules:
+  no_main_queue_sync:
+    name: "Synchronous main queue dispatch"
+    included: '(^|/)(Packages|Examples)/.*\.swift$'
+    regex: '\bDispatchQueue\s*\.\s*main\s*\.\s*sync\b'
+    match_kinds:
+      - identifier
+      - typeidentifier
+    message: "Use a main-actor boundary or an asynchronous hop to the main actor."
+    severity: error

@@ -1,0 +1,15 @@
+#!/bin/sh
+set -eu
+
+staged_paths=$(git diff --cached --name-only -- '*.swift' .swiftlint.yml Scripts/lint.sh)
+[ -n "$staged_paths" ] || exit 0
+
+# Read staged files and configuration, including partially staged edits.
+snapshot=$(mktemp -d "${TMPDIR:-/tmp}/capbridge-lint.XXXXXX")
+trap 'rm -rf "$snapshot"' EXIT
+trap 'exit 129' HUP
+trap 'exit 130' INT
+trap 'exit 143' TERM
+
+git checkout-index --all --prefix="$snapshot/"
+sh "$snapshot/Scripts/lint.sh"
