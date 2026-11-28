@@ -8,7 +8,8 @@ let package = Package(
         .library(name: "CXBridgeCore", targets: ["CXBridgeCore"])
     ],
     targets: [
-        .target(name: "CXBridgeCore", path: "Sources/CXBridgeCore")
+        .target(name: "CXBridgeCore", path: "Sources/CXBridgeCore"),
+        .testTarget(name: "CXBridgeCoreTests", dependencies: ["CXBridgeCore"])
     ],
     swiftLanguageModes: [.v6]
 )
