@@ -12,7 +12,8 @@ let package = Package(
     targets: [
         .target(name: "CXBridgeCore", path: "Packages/CXBridgeCore/Sources/CXBridgeCore"),
         .target(name: "CXAuthAndScopeKit", path: "Packages/CXAuthAndScopeKit/Sources/CXAuthAndScopeKit"),
-        .target(name: "CXTelemetryAndStability", path: "Packages/CXTelemetryAndStability/Sources/CXTelemetryAndStability")
+        .target(name: "CXTelemetryAndStability", path: "Packages/CXTelemetryAndStability/Sources/CXTelemetryAndStability"),
+        .testTarget(name: "CXBridgeCoreTests", dependencies: ["CXBridgeCore"], path: "Packages/CXBridgeCore/Tests/CXBridgeCoreTests")
     ],
     swiftLanguageModes: [.v6]
 )
