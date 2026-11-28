@@ -12,6 +12,18 @@ Send USD cents as a JSON integer from 1 through 999999999 inclusive. Encode USD 
 
 For an approved retry, use a fresh callback ID and the same business key. Within 24 hours, the authority returns the previously recorded intent for the same user, partner, key and terms. Changing the amount under that key returns `IDEMPOTENCY_CONFLICT`.
 
+## Native authorization by method
+
+The host resolves a catalog tap or a registered deep link to a bundled main document and its native partner registration. The trusted entry point for loyalty is its catalog entry. Checkout also supports its registered deep link. At either entry, the host checks the active WebView, main frame and document generation before accepting any call. An untrusted or retired document receives no wire reply.
+
+| Method | Partner audience and scope | Native consent | Correlated failure |
+|---|---|---|---|
+| `platform.capabilities` | Any live enrolled document. No user grant or audience-specific scope required. | None | A native deadline yields `TIMEOUT`. Discovery grants no access to listed methods. |
+| `profile.read` | Current user's grant for the launched partner and its registered audience, with `profile:read`. | No per-call prompt | Missing or expired sign-in yields `UNAUTHENTICATED`. Wrong partner, audience or scope yields `SCOPE_DENIED`. |
+| `paymentIntent.prepare` | Current user's grant for the launched partner and its registered audience, with `payments:prepare`. Only checkout has this grant in the sample. | Confirm these terms in native UI on each preparation request. | Check sign-in and grant first. Then a disabled method yields `METHOD_DISABLED`, dismissal yields `CANCELLED`, and changed terms under an accepted key yield `IDEMPOTENCY_CONFLICT`. |
+
+The [trust model](../../docs/security/threat-model.md) covers changes during consent, refresh and navigation. The [data inventory](../../docs/security/data-inventory.md) defines what each boundary may retain.
+
 ## Reading envelopes
 
 - Send a JSON object with `protocolVersion`, `callbackId`, `method` and `params`. Replies carry the host's wire version, the original callback ID and exactly one object named `result` or `error`. The test harness unwraps each fixture. It sends the value of `request` and compares the response with `reply`. A null expected reply represents transport silence.
