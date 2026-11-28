@@ -1,0 +1,22 @@
+<Scheme LastUpgradeVersion="1620" version="1.7">
+  <BuildAction parallelizeBuildables="NO" buildImplicitDependencies="YES">
+    <BuildActionEntries>
+      <BuildActionEntry buildForTesting="YES" buildForRunning="YES" buildForProfiling="YES" buildForArchiving="YES" buildForAnalyzing="YES">
+        <BuildableReference BuildableIdentifier="primary" BlueprintIdentifier="48C20153A58D170D36EA83FD" BuildableName="HostSuperAppDemo.app" BlueprintName="HostSuperAppDemo" ReferencedContainer="container:HostSuperAppDemo.xcodeproj" />
+      </BuildActionEntry>
+    </BuildActionEntries>
+  </BuildAction>
+  <TestAction buildConfiguration="Debug" />
+  <LaunchAction buildConfiguration="Debug">
+    <BuildableProductRunnable runnableDebuggingMode="0">
+      <BuildableReference BuildableIdentifier="primary" BlueprintIdentifier="48C20153A58D170D36EA83FD" BuildableName="HostSuperAppDemo.app" BlueprintName="HostSuperAppDemo" ReferencedContainer="container:HostSuperAppDemo.xcodeproj" />
+    </BuildableProductRunnable>
+  </LaunchAction>
+  <ProfileAction buildConfiguration="Release">
+    <BuildableProductRunnable runnableDebuggingMode="0">
+      <BuildableReference BuildableIdentifier="primary" BlueprintIdentifier="48C20153A58D170D36EA83FD" BuildableName="HostSuperAppDemo.app" BlueprintName="HostSuperAppDemo" ReferencedContainer="container:HostSuperAppDemo.xcodeproj" />
+    </BuildableProductRunnable>
+  </ProfileAction>
+  <AnalyzeAction buildConfiguration="Debug" />
+  <ArchiveAction buildConfiguration="Release" revealArchiveInOrganizer="YES" />
+</Scheme>
