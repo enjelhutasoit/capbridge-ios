@@ -1,0 +1,219 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+		7508EF28938C079BDC9AE35F /* AppDelegate.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = AppDelegate.swift;
+			sourceTree = "<group>";
+		};
+		7B594B6DB375E1BF3F23CDD6 /* Info.plist */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = text.plist.xml;
+			path = Info.plist;
+			sourceTree = "<group>";
+		};
+		F82E6584A27DBF576E3CF390 /* HostSuperAppDemo.app */ = {
+			isa = PBXFileReference;
+			explicitFileType = wrapper.application;
+			path = HostSuperAppDemo.app;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		179F2225059AAC9EC2BB31FD /* Main group */ = {
+			isa = PBXGroup;
+			children = (
+				7508EF28938C079BDC9AE35F /* AppDelegate.swift */,
+				7B594B6DB375E1BF3F23CDD6 /* Info.plist */,
+				FE0A091FDBFB3E9C31B7A1BD /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		FE0A091FDBFB3E9C31B7A1BD /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				F82E6584A27DBF576E3CF390 /* HostSuperAppDemo.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		EF313A3FD2A1A9292838E2E2 /* AppDelegate in Sources */ = {
+			isa = PBXBuildFile;
+			fileRef = 7508EF28938C079BDC9AE35F /* AppDelegate.swift */;
+		};
+		7F8EAFD77062AAF50D691DF9 /* Local CXBridgeCore */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ../../Packages/CXBridgeCore;
+		};
+		6E4D3727D86A5B2DFD6D4854 /* CXBridgeCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 7F8EAFD77062AAF50D691DF9 /* Local CXBridgeCore */;
+			productName = CXBridgeCore;
+		};
+		1C2C3AA96B5D61AA20B0BBEE /* CXBridgeCore in Frameworks */ = {
+			isa = PBXBuildFile;
+			productRef = 6E4D3727D86A5B2DFD6D4854 /* CXBridgeCore */;
+		};
+		CF6E6BE0502F3EA9EC30752D /* Local CXAuthAndScopeKit */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ../../Packages/CXAuthAndScopeKit;
+		};
+		C793C56770599677716B30C3 /* CXAuthAndScopeKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = CF6E6BE0502F3EA9EC30752D /* Local CXAuthAndScopeKit */;
+			productName = CXAuthAndScopeKit;
+		};
+		02C52792F8F9BCD36AB7FB86 /* CXAuthAndScopeKit in Frameworks */ = {
+			isa = PBXBuildFile;
+			productRef = C793C56770599677716B30C3 /* CXAuthAndScopeKit */;
+		};
+		A453549D979314CE58B01FB4 /* Local CXTelemetryAndStability */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ../../Packages/CXTelemetryAndStability;
+		};
+		BA0AF1603A25567677D8E9BC /* CXTelemetryAndStability */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A453549D979314CE58B01FB4 /* Local CXTelemetryAndStability */;
+			productName = CXTelemetryAndStability;
+		};
+		478AF53076338213223FEE08 /* CXTelemetryAndStability in Frameworks */ = {
+			isa = PBXBuildFile;
+			productRef = BA0AF1603A25567677D8E9BC /* CXTelemetryAndStability */;
+		};
+		2EB56BE3C2D93CDAB0C52E67 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EF313A3FD2A1A9292838E2E2 /* AppDelegate in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AF39DD055C3EF8226FBE929D /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1C2C3AA96B5D61AA20B0BBEE /* CXBridgeCore in Frameworks */,
+				02C52792F8F9BCD36AB7FB86 /* CXAuthAndScopeKit in Frameworks */,
+				478AF53076338213223FEE08 /* CXTelemetryAndStability in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		87DF60DE337FB58864343E39 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		40609A412964FFB79DAE9C3A /* Project Debug */ = {
+			isa = XCBuildConfiguration;
+			name = Debug;
+			buildSettings = {
+				SDKROOT = iphoneos;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SWIFT_VERSION = 6.0;
+				CLANG_ENABLE_MODULES = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+		};
+		24B7DFA423B1C8A2130AE03E /* Project Release */ = {
+			isa = XCBuildConfiguration;
+			name = Release;
+			buildSettings = {
+				SDKROOT = iphoneos;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SWIFT_VERSION = 6.0;
+				CLANG_ENABLE_MODULES = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+			};
+		};
+		EA4CB304C2116E38EA8A7F98 /* Project configurations */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				40609A412964FFB79DAE9C3A /* Project Debug */,
+				24B7DFA423B1C8A2130AE03E /* Project Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		0EBCCE7E849217E0F38EE944 /* Target Debug */ = {
+			isa = XCBuildConfiguration;
+			name = Debug;
+			buildSettings = {
+				INFOPLIST_FILE = Info.plist;
+				PRODUCT_BUNDLE_IDENTIFIER = org.capbridge.HostSuperAppDemo;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+			};
+		};
+		7991A9F77295B3B6F9BF6599 /* Target Release */ = {
+			isa = XCBuildConfiguration;
+			name = Release;
+			buildSettings = {
+				INFOPLIST_FILE = Info.plist;
+				PRODUCT_BUNDLE_IDENTIFIER = org.capbridge.HostSuperAppDemo;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+			};
+		};
+		002C68F65F4A1FB0C52F58B6 /* Target configurations */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0EBCCE7E849217E0F38EE944 /* Target Debug */,
+				7991A9F77295B3B6F9BF6599 /* Target Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		48C20153A58D170D36EA83FD /* HostSuperAppDemo */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 002C68F65F4A1FB0C52F58B6 /* Target configurations */;
+			buildPhases = (
+				2EB56BE3C2D93CDAB0C52E67 /* Sources */,
+				AF39DD055C3EF8226FBE929D /* Frameworks */,
+				87DF60DE337FB58864343E39 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = HostSuperAppDemo;
+			packageProductDependencies = (
+				6E4D3727D86A5B2DFD6D4854 /* CXBridgeCore */,
+				C793C56770599677716B30C3 /* CXAuthAndScopeKit */,
+				BA0AF1603A25567677D8E9BC /* CXTelemetryAndStability */,
+			);
+			productName = HostSuperAppDemo;
+			productReference = F82E6584A27DBF576E3CF390 /* HostSuperAppDemo.app */;
+			productType = "com.apple.product-type.application";
+		};
+		F6F4DA8D93E88A08220E03B7 /* Project */ = {
+			isa = PBXProject;
+			buildConfigurationList = EA4CB304C2116E38EA8A7F98 /* Project configurations */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 179F2225059AAC9EC2BB31FD /* Main group */;
+			packageReferences = (
+				7F8EAFD77062AAF50D691DF9 /* Local CXBridgeCore */,
+				CF6E6BE0502F3EA9EC30752D /* Local CXAuthAndScopeKit */,
+				A453549D979314CE58B01FB4 /* Local CXTelemetryAndStability */,
+			);
+			productRefGroup = FE0A091FDBFB3E9C31B7A1BD /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				48C20153A58D170D36EA83FD /* HostSuperAppDemo */,
+			);
+		};
+	};
+	rootObject = F6F4DA8D93E88A08220E03B7 /* Project */;
+}
